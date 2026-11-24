@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-18T06:57:02.170656",
+  "timestamp": "2026-11-18T22:14:44.674180",
   "cli_args": {
     "config": "config.yaml",
-    "macrorep": 0,
+    "macrorep": 194,
     "usepickle": false,
     "plot_solspace": false,
     "clean_solspace": false,
