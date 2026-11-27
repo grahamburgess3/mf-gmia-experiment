@@ -1,20 +1,21 @@
 {
-  "timestamp": "2026-06-30T15:26:35.434087",
+  "timestamp": "2026-11-27T12:37:50.946682",
   "cli_args": {
     "config": "config.yaml",
-    "macrorep": 9,
+    "macrorep": 0,
     "usepickle": false,
     "plot_solspace": false,
     "clean_solspace": false,
     "get_objective_surface": false,
     "get_objective_surface_lf": false,
     "plot_iterations": false,
+    "initial_design": false,
     "optimise": true,
-    "standardise": true,
+    "standardise": false,
     "parallelise": false,
     "parallelise_outside_python": true,
     "parallelise_mle": false,
     "commentry": false,
-    "diagnose": true
+    "diagnose": false
   }
 }

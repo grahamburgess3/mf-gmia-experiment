@@ -30,4 +30,4 @@ inventory:
         demand: 25
         demand_amplitutde: 0
         demand_wavelength: 1
-	penalty_multiplier: 0.05
+        penalty_multiplier: 0.05
