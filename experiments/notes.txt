@@ -5,3 +5,11 @@ exp053 - sasena - mfgmia-corr (LF model 1)
 exp054 - sasena - mfgmia-corr (LF model 2)
 
 exp071 - MFGMIA g1
+  -
+  -
+  -
+exp080 - initial MFGMIA/mfGMIAem/GMIA comparison Nov 2026
+
+exp081 - GMIA version of Inventory problem
+exp082 - GMIA version of inventory problem (with quadratic penalty term around the true minimum)
+

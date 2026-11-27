@@ -1,0 +1,33 @@
+feasible_set_coordinates:
+  - [1,100,100]
+  - [1,100,100]  
+n_X2: 20
+models:
+  - model_name: inventory_gmia
+    stochastic: True
+    variance: null
+    parent: null
+number_of_replications: 20
+r_simulated: 2
+r_newpoint: 10
+r_samplebest: 2
+design_points_method: lhs
+seed: 12345
+algorithm: gmia
+simulation_budget: 1600
+macro_reps: 1
+macro_reps_same_hyperparams: 1
+true_opt: [36,17]
+true_opt_index: null
+cores: 1
+inventory:
+        num_periods: 30
+        shortage_cost: 5
+        holding_cost: 1
+        ordering_cost_fixed: 32
+        ordering_cost_variable: 3
+        lead_time: 0
+        demand: 25
+        demand_amplitutde: 0
+        demand_wavelength: 1
+	penalty_multiplier: 0.05
