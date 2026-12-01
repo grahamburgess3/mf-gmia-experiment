@@ -7,7 +7,7 @@ models:
     stochastic: True
     variance: null
     parent: null
-number_of_replications: 10
+number_of_replications: 50000
 r_simulated: 10
 r_newpoint: 10
 r_samplebest: 10
