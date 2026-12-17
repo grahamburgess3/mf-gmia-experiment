@@ -2,7 +2,7 @@
 
 #SBATCH -J inventory-gmia
 #SBATCH -o inventory-gmia_%A_%a.out
-#SBATCH --array=0-149%20
+#SBATCH --array=150-399%20
 #SBATCH -c 1
 #SBATCH --ntasks=1
 #SBATCH --mem-per-cpu=5GB
@@ -15,9 +15,6 @@ source ~/start-pyenv
 # move into project directory and setup environ
 cd ~/mf-gmia-experiment
 source .venv/bin/activate
-
-# debuging
-echo "Array task ID: '$SLURM_ARRAY_TASK_ID'"
 
 # run
 cd ~/mf-gmia-experiment/experiments/exp081
